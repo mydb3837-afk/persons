@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+ font-family: 'Poppins', sans-serif;
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ scroll-behavior: smooth;
+}
+
+header {
+    background-color: #f0f0f0;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+
+}
+
+.logo{
+    text-decoration: none;
+    outline-color:#3a6cf4;
+    text-transform:uppercase ;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+.navigation a{
+    color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+.navigation a:hover{
+    color:#601cfc;
+}
+
+
+section{
+    padding: 100px 200px;
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(img/Copilot_20250918_180920.png);
+    background-size: cover;
+    background-attachment: fixed;
+}
+.main h2 
+{
+    color: #fff;
+    font-size: 1.4em;
+    font-weight: 500;
+}
+.main h2 span{
+    display: inline-block;
+    margin-top: 10px;
+    color: #6c88d4;
+    font-size: 3em;
+    font-weight: 600;
+}
+.main h3{
+    color:#fff;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.main-btn{
+    color: #fff;
+    background-color: #3a6cf4;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 600;
+    display: inline-block;
+    padding:0.9375em 2.1875em ;
+    letter-spacing: 1px;
+    border-radius:15px ;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+}
+.main-btn:hover {
+    background-color: #0a49f6;
+    transform:scale(1.1);
+}
+.social-icons a{
+    color: #fff;
+    font-size: 1.7em;
+    padding-right: 30px;
+}
+
+
+.title{
+    display: flex;
+    justify-content: center;
+    color: #3a6cf4;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.card{
+    background-color: #fff;
+    width: 21.25em;
+    box-shadow: 0 5px 25px rgba(1 1 1 / 15%);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+.card:hover{
+    transform:scale(1.1); 
+}
+.icon{
+    color: #3a6cf4;
+    font-size: 8em;
+    text-align: center;
+
+}
+
+
+.info{
+text-align: center;
+}
+
+.info h3{
+color: #3a6cf4;
+font-size: 1.2em;
+font-weight: 700;
+margin: 10px;
+}
+
+
+.projects{
+    background-color:#000016;
+}
+
+.projects .content{
+margin-top: 30px;
+}
+----------------------------------------------
+body{
+  margin:0; font-family: "Segoe UI", Tahoma, "Helvetica Neue", Arial;
+  
+    color:#e6eef6;
+     -webkit-font-smoothing:antialiased;
+  }
+  
+  .videos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    
+  }
+  
+  .video-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    padding: 15px;
+    transition: transform 0.3s;
+    
+  }
+  
+  .video-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .video-card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .video-card h3 {
+    font-size: 18px;
+    margin: 10px 0 5px;
+    color: #0077cc;
+  }
+  
+  .video-card p {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .video-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+    
+  }
+  .video-card a:hover{
+    color: #601cfc;
+  }
+
+  .contact .icon{
+    font-size:4.5em;
+
+  }
+
+   .contact .info h3{
+    color: #000;
+    
+   }
+
+   .contact .info p{
+    font-size: 1.3em;
+   }
+
+   .footer{
+    background-color: #000016;
+    color: #fff;
+    padding: 2em; 
+    display: flex;
+    justify-content: space-between;
+   }.footer-title{
+    font-size: 1.3em;
+    font-weight: 600;
+   }
+
+   .footer-title span{
+    color:#3a6cf4;
+   }
+
+   .footer .social-icons a{
+    font-size: 1.3em;
+
+   }
+
+
+
+
+   .Informations{
+   
+    color: #0077cc;
+    background-color: #333;
+    margin-top: 50px;
+    
+   }
+
+
+   ------------------------------------------------------------
+
+   .Thebooks{
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 50px;
+    
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    display: flex;
+    justify-content: center; /* أفقيًا في الوسط */
+    flex-wrap: wrap;         /* ينزلوا تحت بعض */
+    
+    
+  }
+
+  .book {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s;
+  }
+
+  .book:hover {
+    transform: translateY(-5px);
+    background: #334155;
+    
+  }
+
+  .book a {
+    text-decoration: none;
+    color: #38bdf8;
+    font-weight: bold;
+    
+  }
+
+  .book a:hover{
+    color: #601cfc;
+  }
+
+  .book-title {
+    margin: 15px 0 5px;
+    font-size: 18px;
+  }
+
+  .book-author {
+    font-size: 14px;
+    color: #94a3b8;
+  }
+
+
+ 
+
+  
+
+
